@@ -8,7 +8,7 @@ It describes a rare phenomenon, weapon system, or combat state where raw, unyiel
 
 ---
 
-## ⚡ The Etymological Trinity
+## The Etymological Trinity
 
 The identity of **Sainovex** is forged by combining three fundamental concepts:
 
@@ -18,7 +18,7 @@ The identity of **Sainovex** is forged by combining three fundamental concepts:
 
 ---
 
-## 🌌 Core Definition & Usage
+## Core Definition & Usage
 
 > **Sainovex** *(definition)*: An unstoppable force moving with singular, mathematical purpose. A state where infinite energy meets absolute directional control.
 
