@@ -27,3 +27,5 @@ The identity of **Sainovex** is forged by combining three fundamental concepts:
 - **In Combat & Abilities:** A *Sainovex Strike* is an attack that doesn't just hit a target—it punches entirely through spatial defenses during a 0-latency time freeze, delivering the infinite kinetic output ($\infty$) of a dying star directly into a single millimeter of impact space.
 - **In Technology & Systems:** A *Sainovex Core* is an advanced engine operating at indeterminate singularity efficiency—generating infinite output ($\infty$) with zero mechanical wear, zero thermal leakage, and zero lag ($0$).
 - **In Physics & Lore:** A *Sainovex Vector* is a path of movement or energy transfer that cannot be deflected, absorbed, or redirected because it bypasses the rules of reality entirely.
+
+- &#FF3300S&#ff9822N&#ffe764V&#fff5c1X&7
