@@ -14,7 +14,7 @@ The identity of **Sainovex** is forged by combining three fundamental concepts:
 
 - **Sai** (*derived from Saitama*): Represents **Absolute Magnitude ($\infty$)**. It brings the idea of an untouchable peak, limitless physical capability, and a force so total that it resolves any conflict in a single instance.
 - **Nov** (*derived from Supernova*): Represents **Raw Energy & Transformation ($\infty$)**. It contributes the explosive, catastrophic power of a collapsing star—an unstoppable burst of light, heat, and kinetic mass.
-- **Vex** (*derived from Vector*): Represents **Absolute Precision & The Zero-Point ($0$)**. It provides the spatial discipline—exact angles, zero-drag velocity, and the mathematical paradox where absolute zero ($0$) neutralizes all resistance and freezes time itself.
+- **Vex** (*derived from Vector*): Represents **Absolute Precision & The Zero-Point (𝟶)**. It provides the spatial discipline—exact angles, zero-drag velocity, and the mathematical paradox where absolute zero ($0$) neutralizes all resistance and freezes time itself.
 
 ---
 
